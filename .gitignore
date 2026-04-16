@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific
+leads.db
+state.json
+leads_export.csv
+*.png
+*.pdf
+
+# Playwright
+.playwright-cli/
+
+# Test/Debug
+test_debug.py
+
+# macOS
+.DS_Store
+
+# Cache
+.ruff_cache/
